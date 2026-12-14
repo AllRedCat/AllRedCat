@@ -44,7 +44,7 @@
 
 ## 📊 𝙂𝙞𝙩𝙃𝙪𝙗 𝙎𝙩𝙖𝙩𝙨
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AllRedCat)](https://github.com/stats-organization/github-stats-extended)
 
 <!-- <p align="center"> -->
   <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AllRedCat&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/> -->
