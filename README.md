@@ -44,7 +44,7 @@
 
 ## 📊 𝙂𝙞𝙩𝙃𝙪𝙗 𝙎𝙩𝙖𝙩𝙨
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AllRedCat)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AllRedCat&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=AllRedCat&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)
 
 <!-- <p align="center"> -->
   <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AllRedCat&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/> -->
