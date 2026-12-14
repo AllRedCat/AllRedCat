@@ -51,6 +51,7 @@
   <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AllRedCat&layout=compact&langs_count=8&theme=dracula"/> -->
 <!-- </p> -->
 
+<!--
 ---
 
 ## 🚀 𝙋𝙧𝙤𝙟𝙚𝙘𝙩𝙨
@@ -58,7 +59,7 @@
 - **[Awesome API Project]** - Node.js + Bun + TypeScript | C# APS.NET
 - **[Embedded System]** - C/C++ IoT Control System  
 - **[Automation Tool]** - Python + .NET Core  
-
+-->
 <!---
 ---
 
